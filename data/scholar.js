@@ -1,7 +1,7 @@
 // Live scholarly metrics — refreshed automatically by scripts/update_scholar.py
 // (run daily via GitHub Actions once the site is on GitHub Pages).
 const SCHOLAR_STATS = {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "citations": 371,
   "hIndex": 11,
   "i10Index": 13,
