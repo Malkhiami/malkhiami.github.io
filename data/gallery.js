@@ -14,13 +14,6 @@ const GALLERY = [
     caption: "The CureRover prototype: tracked chassis, onboard water tank, pump and spray bar",
     category: "Graduation projects"
   },
-  {
-    src: "assets/videos/curerover-clip.mp4",
-    type: "video",
-    poster: "assets/images/gallery/curerover-clip-poster.jpg",
-    caption: "CureRover in 99 seconds: the team's animated pitch for autonomous concrete curing",
-    category: "Graduation projects"
-  },
   // ---- Site visit: Future Ready-Mix concrete plant, November 2026 (PBL + CIVL 212) ----
   {
     src: "assets/images/gallery/future-2026-group.jpg",
