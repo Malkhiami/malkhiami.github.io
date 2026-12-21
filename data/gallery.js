@@ -3,6 +3,24 @@
 // Until a photo file exists, the site shows a placeholder tile with the expected
 // filename, so you can see exactly what to add.
 const GALLERY = [
+  // ---- Graduation project: CureRover autonomous concrete-curing robot (industry recognition, Dec 2026) ----
+  {
+    src: "assets/images/gallery/curerover-award-team.jpg",
+    caption: "The CureRover team with their industry recognition at the 2026 AU Engineering Exhibition",
+    category: "Graduation projects"
+  },
+  {
+    src: "assets/images/gallery/curerover-1.jpg",
+    caption: "The CureRover prototype: tracked chassis, onboard water tank, pump and spray bar",
+    category: "Graduation projects"
+  },
+  {
+    src: "assets/videos/curerover-clip.mp4",
+    type: "video",
+    poster: "assets/images/gallery/curerover-clip-poster.jpg",
+    caption: "CureRover in 99 seconds: the team's animated pitch for autonomous concrete curing",
+    category: "Graduation projects"
+  },
   // ---- Site visit: Future Ready-Mix concrete plant, November 2026 (PBL + CIVL 212) ----
   {
     src: "assets/images/gallery/future-2026-group.jpg",
