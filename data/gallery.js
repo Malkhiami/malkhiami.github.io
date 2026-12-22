@@ -3,6 +3,12 @@
 // Until a photo file exists, the site shows a placeholder tile with the expected
 // filename, so you can see exactly what to add.
 const GALLERY = [
+  // ---- CIB Best Doctoral Dissertation Award 2026 ----
+  {
+    src: "assets/images/gallery/cib-award-announcement.jpg",
+    caption: "Winner of the CIB Best Doctoral Dissertation Award 2026: the announcement at cibworld.org",
+    category: "Research in action"
+  },
   // ---- Graduation project: CureRover autonomous concrete-curing robot (industry recognition, Dec 2026) ----
   {
     src: "assets/images/gallery/curerover-award-team.jpg",
